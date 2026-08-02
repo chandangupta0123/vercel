@@ -6,7 +6,7 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-const API_KEY = process.env.GEMINI_API_KEY;
+const API_KEY = 'AQ.Ab8RN6IcVOjFtrZYcNNkm_hWxbFJxbjGuriLnIj1lG4Rpmyhxg';
 const MODELS = ['gemini-3.6-flash' ];
 
 /* ---------------- PROBLEM DATA ---------------- */
