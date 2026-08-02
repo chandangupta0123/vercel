@@ -82,7 +82,7 @@ Create the required `.env` files for each service.
 Example:
 
 ```env 
-AI_API_KEY=  # Get your free key at: https://aistudio.google.com/app/apikeyAQ. 
+AI_API_KEY=  https://aistudio.google.com/api-keys
 ```
 
 ---
