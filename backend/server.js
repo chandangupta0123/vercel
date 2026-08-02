@@ -7,7 +7,7 @@ app.use(cors());
 app.use(express.json());
 
 /* ======================== CONFIG ======================== */
-const API_KEY = process.env.GEMINI_API_KEY;
+const API_KEY = 'AQ.Ab8RN6IcVOjFtrZYcNNkm_hWxbFJxbjGuriLnIj1lG4Rpmyhxg';
 const MODELS = ['gemini-3.6-flash' ];
 const IS_PROD = process.env.NODE_ENV === 'production';
  
