@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: cg-backend
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: PORT
+        value: 10000
+      - key: AI_SERVICE_URL
+        fromService:
+          name: cg-ai-service
+          type: web
+          property: hostport
+
+  - type: web
+    name: cg-ai-service
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: PORT
+        value: 10000
+      - key: GEMINI_API_KEY
+        sync: false  # Set this manually in Render dashboard

@@ -1,0 +1,9 @@
+{
+  "name": "cg-fullstack",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "docker compose up",
+    "build": "cd frontend && npm install && npm run build"
+  }
+}
